@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "645516637787",
+    "firebase_url": "https://hallo-88de1-default-rtdb.firebaseio.com",
+    "project_id": "hallo-88de1",
+    "storage_bucket": "hallo-88de1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:645516637787:android:6881c1e43c9e066ba0717e",
+        "android_client_info": {
+          "package_name": "com.nokos.xyrus"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "645516637787-c8plnc931mivva3d4hk2emfppi933c9k.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7vsYrrnHPIZ9QGdaAzh0KTudoGR0hoYg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "645516637787-c8plnc931mivva3d4hk2emfppi933c9k.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

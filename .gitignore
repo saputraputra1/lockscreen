@@ -1,0 +1,32 @@
+# Firebase credentials (RAHASIA - jangan commit!)
+firebase-service-account.json
+admin-panel/firebase-service-account.json
+
+# Environment
+.env
+.env.local
+
+# Node
+node_modules/
+admin-panel/node_modules/
+
+# Android
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+*.apk
+*.aab
+*.keystore
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
